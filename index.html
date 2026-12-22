@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cooniah Treats — Kue Kering Rumahan Artisan</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#120B08',
+            espressoLight: '#1E1410',
+            cream: '#F6EFEA',
+            sand: '#E8DCD2',
+            gold: '#D8B186',
+            goldHover: '#C59B6D',
+            cocoa: '#3E2B22',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-cream text-cocoa font-sans antialiased selection:bg-gold selection:text-espresso">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-40 bg-espresso/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <!-- Brand -->
+      <a href="#beranda" class="flex items-center gap-3 group">
+        <img src="assets/Logo Cooniah.png" alt="Logo Cooniah Treats" class="w-11 h-11 rounded-full object-cover border border-gold/40 bg-cream" />
+        <div class="leading-tight">
+          <span class="block font-serif text-lg font-semibold tracking-wide text-cream">COONIAH</span>
+          <span class="block text-[11px] tracking-[0.22em] text-gold uppercase">Treats</span>
+        </div>
+      </a>
+
+      <!-- Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-medium tracking-[0.15em] uppercase text-cream/80">
+        <a href="#beranda" class="hover:text-gold transition">Beranda</a>
+        <a href="#menu" class="hover:text-gold transition">Menu</a>
+        <a href="#galeri" class="hover:text-gold transition">Galeri</a>
+        <a href="#kisah-kami" class="hover:text-gold transition">Tentang Kami</a>
+        <a href="#kontak" class="hover:text-gold transition">Kontak</a>
+      </nav>
+
+      <!-- Direct WA Action -->
+      <a
+        href="https://wa.me/6282131065296?text=Halo%20Cooniah%20Treats%2C%20saya%20mau%20pesan%20cookies.%0A%0ANama%3A%20%0AVarian%3A%20%0AJumlah%20Toples%3A%20%0AAlamat%20Pengiriman%3A%20"
+        target="_blank"
+        rel="noopener"
+        class="inline-flex items-center justify-center bg-gold hover:bg-goldHover text-espresso text-xs font-bold tracking-[0.12em] uppercase px-5 py-2.5 rounded-sm transition"
+      >
+        Pesan via WA
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH VIDEO BUMPER -->
+  <section id="beranda" class="relative bg-espresso text-cream overflow-hidden min-h-[540px] flex items-center">
+    <video
+      src="assets/cookie-story.mp4"
+      autoplay
+      loop
+      muted
+      playsinline
+      class="absolute inset-0 w-full h-full object-cover opacity-55"
+    ></video>
+    <div class="absolute inset-0 bg-gradient-to-r from-espresso via-espresso/80 to-espresso/30"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-20 md:py-28 w-full">
+      <div class="max-w-xl space-y-6">
+        <p class="text-xs font-semibold tracking-[0.25em] uppercase text-gold">Segar dari Oven</p>
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.12] tracking-tight">
+          DIBUAT DENGAN CINTA, HADIRKAN SENYUMAN.
+        </h1>
+        <p class="text-cream/85 text-sm sm:text-base leading-relaxed">
+          Kue kering rumahan artisan yang dipanggang emas dengan bahan-bahan premium pilihan. Renyah di luar, lembut di dalam, dikemas segar untuk setiap momen manis Anda.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#menu" class="bg-gold hover:bg-goldHover text-espresso text-xs font-bold tracking-[0.14em] uppercase px-7 py-3.5 rounded-sm transition">
+            Lihat Menu
+          </a>
+          <a href="#galeri" class="border border-cream/40 hover:border-gold hover:text-gold text-cream text-xs font-semibold tracking-[0.14em] uppercase px-7 py-3.5 rounded-sm transition">
+            Foto Kemasan Asli
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP 3 VARIAN UTAMA -->
+  <section class="bg-white/60 border-b border-sand">
+    <div class="max-w-5xl mx-auto px-5 sm:px-8 py-8 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center sm:text-left">
+      <a href="#menu" class="flex items-center justify-center sm:justify-start gap-4 group">
+        <img src="assets/og-cookies.png" alt="The OG Cookies" class="w-16 h-16 rounded-full object-cover border border-sand group-hover:scale-105 transition" />
+        <div>
+          <h3 class="text-xs font-bold tracking-[0.12em] uppercase text-espresso">The OG Cookies</h3>
+          <span class="text-[11px] text-cocoa/70 group-hover:text-goldHover transition">Lihat Detail &rarr;</span>
+        </div>
+      </a>
+      <a href="#menu" class="flex items-center justify-center sm:justify-start gap-4 group">
+        <img src="assets/choco-chips.png" alt="Choco Chips Cookies" class="w-16 h-16 rounded-full object-cover border border-sand group-hover:scale-105 transition" />
+        <div>
+          <h3 class="text-xs font-bold tracking-[0.12em] uppercase text-espresso">Choco Chips Cookies</h3>
+          <span class="text-[11px] text-cocoa/70 group-hover:text-goldHover transition">Lihat Detail &rarr;</span>
+        </div>
+      </a>
+      <a href="#menu" class="flex items-center justify-center sm:justify-start gap-4 group">
+        <img src="assets/double-choco.jpeg" alt="Double Choco Cookies" class="w-16 h-16 rounded-full object-cover border border-sand group-hover:scale-105 transition" />
+        <div>
+          <h3 class="text-xs font-bold tracking-[0.12em] uppercase text-espresso">Double Choco Cookies</h3>
+          <span class="text-[11px] text-cocoa/70 group-hover:text-goldHover transition">Lihat Detail &rarr;</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- PRODUK UNGGULAN (3 CARD — DIRECT WA) -->
+  <section id="menu" class="py-20 max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="text-center mb-12 space-y-2">
+      <p class="text-xs font-semibold tracking-[0.22em] uppercase text-goldHover">Produk Unggulan Kami</p>
+      <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso">
+        Dibuat dengan Hati. Rasa yang Tak Terlupakan.
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Card 1 -->
+      <article class="bg-white rounded-md border border-sand overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+        <div class="aspect-square bg-cream overflow-hidden">
+          <img src="assets/og-cookies.png" alt="The OG Cookies" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+          <h3 class="text-sm font-bold tracking-[0.08em] uppercase text-espresso">The OG Cookies</h3>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-base font-semibold text-cocoa">Rp 45.000</span>
+            <button onclick="orderWA('The OG Cookies', 45000)" class="bg-gold hover:bg-goldHover text-espresso text-[11px] font-bold tracking-[0.1em] uppercase px-4 py-2 rounded-sm transition">
+              Pesan via WA
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="bg-white rounded-md border border-sand overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+        <div class="aspect-square bg-cream overflow-hidden">
+          <img src="assets/choco-chips.png" alt="Choco Chips Cookies" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+          <h3 class="text-sm font-bold tracking-[0.08em] uppercase text-espresso">Choco Chips Cookies</h3>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-base font-semibold text-cocoa">Rp 50.000</span>
+            <button onclick="orderWA('Choco Chips Cookies', 50000)" class="bg-gold hover:bg-goldHover text-espresso text-[11px] font-bold tracking-[0.1em] uppercase px-4 py-2 rounded-sm transition">
+              Pesan via WA
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="bg-white rounded-md border border-sand overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+        <div class="aspect-square bg-cream overflow-hidden">
+          <img src="assets/double-choco.jpeg" alt="Double Choco Cookies" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+          <h3 class="text-sm font-bold tracking-[0.08em] uppercase text-espresso">Double Choco Cookies</h3>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-base font-semibold text-cocoa">Rp 52.000</span>
+            <button onclick="orderWA('Double Choco Cookies', 52000)" class="bg-gold hover:bg-goldHover text-espresso text-[11px] font-bold tracking-[0.1em] uppercase px-4 py-2 rounded-sm transition">
+              Pesan via WA
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- GALERI FOTO TOPLES ASLI -->
+  <section id="galeri" class="py-16 bg-white/70 border-y border-sand">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-10 space-y-2">
+        <p class="text-xs font-semibold tracking-[0.22em] uppercase text-goldHover">Real Pict Kemasan</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso">
+          Tampilan Asli dalam Toples
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <figure class="bg-white rounded-md border border-sand overflow-hidden shadow-sm">
+          <div class="aspect-[3/4] overflow-hidden bg-cream">
+            <img src="assets/IMG-20260412-WA0017.jpg.jpeg" alt="Toples The OG Cookies" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <figcaption class="p-4 text-center">
+            <p class="text-xs font-bold tracking-[0.1em] uppercase text-espresso">The OG Cookies</p>
+          </figcaption>
+        </figure>
+
+        <figure class="bg-white rounded-md border border-sand overflow-hidden shadow-sm">
+          <div class="aspect-[3/4] overflow-hidden bg-cream">
+            <img src="assets/IMG-20260412-WA0009.jpg.jpeg" alt="Toples Choco Chips Cookies" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <figcaption class="p-4 text-center">
+            <p class="text-xs font-bold tracking-[0.1em] uppercase text-espresso">Choco Chips Cookies</p>
+          </figcaption>
+        </figure>
+
+        <figure class="bg-white rounded-md border border-sand overflow-hidden shadow-sm">
+          <div class="aspect-[3/4] overflow-hidden bg-cream">
+            <img src="assets/IMG-20260412-WA0011.jpg.jpeg" alt="Toples Double Choco Cookies" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+          </div>
+          <figcaption class="p-4 text-center">
+            <p class="text-xs font-bold tracking-[0.1em] uppercase text-espresso">Double Choco Cookies</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- KISAH KAMI + VIDEO LOOP -->
+  <section id="kisah-kami" class="grid md:grid-cols-2 bg-white border-b border-sand">
+    <div class="flex items-center justify-center px-8 py-16 lg:px-20">
+      <div class="max-w-md space-y-5">
+        <p class="text-xs font-semibold tracking-[0.22em] uppercase text-goldHover">Kisah Kami</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso leading-tight">
+          Dibuat dengan Cinta. Dipanggang Sempurna.
+        </h2>
+        <p class="text-sm text-cocoa/80 leading-relaxed">
+          Di Cooniah Treats, setiap kue kering kami buat secara handmade menggunakan bahan-bahan terbaik. Dari oven kami ke hati Anda — ini lebih dari sekadar membuat kue, ini tentang berbagi kebahagiaan.
+        </p>
+        <div class="pt-2">
+          <a href="#favorit" class="inline-block border border-espresso/30 hover:border-espresso hover:bg-espresso hover:text-cream text-espresso text-xs font-semibold tracking-[0.14em] uppercase px-6 py-3 rounded-sm transition">
+            Lihat Varian Favorit
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative bg-espresso min-h-[360px] md:min-h-[460px] overflow-hidden">
+      <video
+        src="assets/cookie-story.mp4"
+        autoplay
+        loop
+        muted
+        playsinline
+        class="w-full h-full object-cover"
+      ></video>
+      <div class="absolute inset-0 bg-espresso/20 pointer-events-none"></div>
+    </div>
+  </section>
+
+  <!-- BANNER VARIAN TERFAVORIT -->
+  <section id="favorit" class="py-16 max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="bg-white border border-sand rounded-md overflow-hidden grid md:grid-cols-12 items-center shadow-sm">
+      <div class="md:col-span-5 p-8 sm:p-10 space-y-3">
+        <p class="text-[11px] font-semibold tracking-[0.22em] uppercase text-goldHover">Varian Terfavorit</p>
+        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso leading-snug">
+          RENYAH, GURIH &amp; BIKIN NAGIH — PILIH COONIAH FAVORITMU.
+        </h2>
+      </div>
+      <div class="md:col-span-7 grid grid-cols-3 h-52 sm:h-60">
+        <img src="assets/og-cookies.png" alt="The OG Cookies" class="w-full h-full object-cover" />
+        <img src="assets/choco-chips.png" alt="Choco Chips Cookies" class="w-full h-full object-cover" />
+        <img src="assets/double-choco.jpeg" alt="Double Choco Cookies" class="w-full h-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="kontak" class="bg-espresso text-cream/80 py-10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img src="assets/Logo Cooniah.png" alt="Cooniah Treats" class="w-9 h-9 rounded-full object-cover bg-cream border border-gold/40" />
+        <span class="text-xs">&copy; 2026 Cooniah Treats. Hak Cipta Dilindungi.</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 text-xs tracking-wide">
+        <a href="#kisah-kami" class="hover:text-gold transition">Tentang Kami</a>
+        <a href="#menu" class="hover:text-gold transition">Menu</a>
+        <a href="#galeri" class="hover:text-gold transition">Galeri</a>
+        <a href="https://wa.me/6282131065296" target="_blank" rel="noopener" class="hover:text-gold transition">WA: 0821-3106-5296</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT DIRECT WHATSAPP -->
+  <script>
+    const WA_NUMBER = '6282131065296';
+    const formatRp = (n) => 'Rp ' + n.toLocaleString('id-ID');
+
+    function orderWA(productName, price) {
+      const text = [
+        'Halo Cooniah Treats, saya mau pesan:',
+        `- Produk: ${productName} (${formatRp(price)})`,
+        '- Jumlah Toples: ',
+        '- Nama: ',
+        '- Alamat Pengiriman: ',
+        '- Catatan: '
+      ].join('\n');
+
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank');
+    }
+  </script>
+</body>
+</html>
